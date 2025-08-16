@@ -1,0 +1,5 @@
+pywin32
+ttkbootstrap
+requests
+openpyxl
+python-dotenv
